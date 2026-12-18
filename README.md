@@ -1,2 +1,3 @@
-# mariscal-visor-obra
-Visor 3D de obra (central NE Mariscal) publicado por GitHub Pages, cifrado con contraseña
+# Visor de obra · Central NE Mariscal
+
+Visor 3D cifrado (requiere contraseña). Publicado con GitHub Pages.
